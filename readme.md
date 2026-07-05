@@ -16,8 +16,8 @@ RoyalAPI est un système d'api de prevnames Discord basé sur AstroiaAPI, dévlo
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/bipre2466/royal-api.git
-cd royal-api
+git clone https://github.com/bipre2466/Royal-API.git
+cd Royal-API
 
 # 2. Installer les dépendances
 npm install
